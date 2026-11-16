@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/02Projects/algorithm/GCD",
-      "program": "d:/02Projects/algorithm/GCD/build/Debug/outDebug",
+      "cwd": "d:/02Projects/algorithm/LinearList/linkedlist",
+      "program": "d:/02Projects/algorithm/LinearList/linkedlist/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [

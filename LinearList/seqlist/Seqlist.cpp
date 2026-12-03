@@ -121,10 +121,10 @@ void seqlist<T>::print()
 }
 
 // test code
-//  int main(){
-//      int data[3] = {1, 2, 3};
-//      seqlist<int> l1(data, 3);
-//      l1.print();
-//      l1.insert(15, 2);
-//      l1.print();
-//  }
+ int main(){
+     int data[3] = {1, 2, 3};
+     seqlist<int> l1(data, 3);
+     l1.print();
+     l1.insert(15, 2);
+     l1.print();
+ }
